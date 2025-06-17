@@ -116,3 +116,8 @@ Unstake their staked NFTs with `mint address` and get rewards. ( Calculate gener
 
 Claim reward to receive generated $KCROWN from their staking.
 - `claimReward`
+
+### Contact Information
+- Telegram: https://t.me/DevCutup
+- Whatsapp: https://wa.me/13137423660
+- Twitter: https://x.com/devcutup
